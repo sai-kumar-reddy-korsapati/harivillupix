@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Kitiki — Make 3D explainer films with AI agents</title>
+<meta name="description" content="Get the free skills from The Kitiki, Blender code and prompts. Copy one instruction to your AI agent, then explore a tower crane film from script to final shot.">
+<meta name="theme-color" content="#93ccc5">
+<link rel="canonical" href="index.html">
+<link rel="alternate" type="text/markdown" href="./index.md" title="The Kitiki in Markdown">
+<link rel="describedby" type="text/plain" href="./llms.txt">
+<link rel="icon" href="./media/k.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Kitiki — Make 3D films with AI agents">
+<meta property="og:description" content="Six free skills, the Blender code and a whole film to take apart. Copy one instruction to start.">
+<meta property="og:image" content="./media/thekitiki-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Kitiki split-flap board and a tower crane above the city">
+<meta property="og:url" content="./">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="./media/crane.webp" fetchpriority="high">
+<link rel="preload" href="./media/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./studio.js"></script>
+</head>
+<body>
+<a class="skip" href="#install">Skip to the instruction</a>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H4a1 1 0 0 0-1 1v11h2"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M6 10H3v11h18V10h-3"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="18" cy="6" r=".5"/></symbol>
+</svg>
+<main>
+<div class="wall" id="top">
+<div class="archive"><a href="../">← HarivilluPix</a><a href="thekitiki.zip" download>Download offline ZIP ↓</a></div>
+<header class="wrap">
+<a class="brand board" href="index.html" aria-label="The Kitiki home"><span>T</span><span>H</span><span>E</span><span>K</span><span>I</span><span>T</span><span>I</span><span>K</span><span>I</span></a>
+<nav aria-label="Main"><a href="#start">Start here</a><a href="#film">How it works</a><a href="#skills">Skills</a><a href="#series">Series</a></nav>
+<a class="github" href="library.html"><svg aria-hidden="true" viewBox="0 0 24 24" class="solid"><path d="M12 .5a12 12 0 0 0-3.8 23.38c.6.11.82-.26.82-.58v-2.24c-3.34.72-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.31-5.47-1.34-5.47-5.94 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.53.11-3.18 0 0 1.01-.32 3.3 1.23a11.6 11.6 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.88.12 3.18a4.62 4.62 0 0 1 1.23 3.22c0 4.61-2.81 5.63-5.48 5.93.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .5"/></svg>Library <svg><use href="#up"/></svg></a>
+</header>
+<div class="wrap hero">
+<div class="intro">
+<div class="label badge">Free &amp; open source</div>
+<h1>Make 3D films<br>with <em>AI agents.</em></h1>
+<p class="lead">Get the skills, prompts and Blender code behind The Kitiki’s 3D explainers.</p>
+</div>
+<div id="install">
+<div class="console" aria-label="Copy and paste into your agent" role="group">
+<div class="tabs" role="tablist" aria-label="Choose your AI agent">
+<button data-place=".claude/skills/" aria-selected="true" role="tab">Claude Code</button>
+<button data-place=".agents/skills/" role="tab">Codex</button>
+<button data-place=".gemini/skills/" role="tab">Gemini CLI</button>
+<button data-place=".cursor/skills/" role="tab">Cursor</button>
+<button data-place="" role="tab">Other<span> agent</span></button>
+</div>
+<div id="command" role="tabpanel" tabindex="0" data-text="Install all six skills from the local skills/ folder. Check my computer, then ask what 3D video to make.">Install all six skills from the local skills/ folder. Check my computer, then ask what 3D video to make.</div>
+<div class="actions">
+<button class="cta" data-copy="command"><svg><use href="#copy"/></svg><span>Copy prompt</span></button>
+<button class="share"><svg><use href="#share"/></svg>Share</button>
+</div></div>
+<div class="hint"><span>Copy it, send it to your computer.</span><span>Paste the prompt into your agent.</span> <button id="address" aria-label="Copy guide link">Copy link <svg><use href="#copy"/></svg></button></div>
+<span class="status" role="status"></span>
+</div>
+<div class="set">
+<div class="monitor" role="group" aria-label="The Kitiki film previews">
+<div class="screen">
+<video id="reel" muted playsinline loop preload="none" poster="./media/crane.webp" aria-label="A yellow tower crane above a city under construction"></video>
+</div>
+<div class="deck">
+<div class="lamp"></div><div class="board" id="display" role="status" aria-live="polite">Tower crane</div><div class="vents"></div>
+<div class="keys">
+<button aria-label="Previous film" id="prev"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+<button aria-label="Play film" id="play" class="play"><svg class="solid" viewBox="0 0 24 24"><path d="M6 3v18l14-9Z"/></svg></button>
+<button aria-label="Next film" id="next"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+</div></div>
+</div>
+</div>
+</div>
+</div>
+<aside class="person"><div class="wrap"><img width="50" height="50" src="./media/portrait.webp" alt="Akhil in front of his teal wall"><div><strong>Follow <a href="https://www.instagram.com/gurrapu.akhil/">@gurrapu.akhil</a></strong><span> The next steps come there, in Telugu.</span></div><a href="https://www.instagram.com/gurrapu.akhil/" aria-label="Follow Akhil on Instagram"><svg><use href="#ig"/></svg><span>Instagram</span><svg><use href="#up"/></svg></a></div></aside>
+<section id="start" class="wrap band split">
+<div><div class="label">Getting set up</div><h2>Start <em>here.</em></h2><p lang="te-Latn">Coding raakapoyina parledu.</p><div class="strip" aria-hidden="true"><img loading="lazy" src="./media/s02.webp" alt=""><img loading="lazy" src="./media/s13.webp" alt=""><img loading="lazy" src="./media/s20.webp" alt=""></div></div>
+<div>
+<div class="switch" role="tablist" aria-label="Choose your experience"><button role="tab" aria-selected="true">My first agent</button><button role="tab">Developer</button></div>
+<div role="tabpanel" id="first">
+<h3><a href="thekitiki.zip" download>Download the ZIP</a> and open the extracted folder.</h3>
+<p>An agent can write files and run programs there with your permission. Install <a href="https://claude.com/download">Claude Desktop</a> and choose Code, or open <a href="https://developers.openai.com/codex/app/">Codex</a>. Sign in and choose that folder.</p>
+<h3>Paste the <a href="#install">prompt above</a> into the agent.</h3>
+<p>It checks what’s missing. Review each install before you agree. When it asks for a topic, try “Show me how a borewell is drilled in six seconds.” Pick a language and record your voice on your phone.</p>
+</div>
+<div role="tabpanel" id="dev" hidden>
+<h3>Install from your project root.</h3>
+<p>With Node.js installed, run the repo’s command in your terminal. Choose your agent and all six skills. You can set <code>DISABLE_TELEMETRY=1</code> in your environment first to disable the installer’s usage reports.</p>
+<div class="snippet"><code id="shell">npx skills add ./skills</code><button data-copy="shell" aria-label="Copy terminal command"><svg><use href="#copy"/></svg><span></span></button></div>
+<p>Or paste this README instruction into the agent.</p>
+<div class="snippet"><code id="readme">Install The Kitiki skills from the local skills/ folder. Then check whether my computer is ready.</code><button data-copy="readme" aria-label="Copy README prompt"><svg><use href="#copy"/></svg><span></span></button></div>
+<p>Ask it to run <code>scripts/doctor.py --no-draw</code> from the thekitiki skill and offer the test picture. Keep all six folders together. Inspect <a href="library.html#tower-crane">the example</a> before your first build.</p>
+</div>
+<div class="conditions">
+<h3>What you’ll need</h3>
+<p>A computer with Blender 5, FFmpeg and Python 3.9+. Use a Mac with M1 or newer, Windows or Linux. The kit was tested on Mac. Windows and Linux still need hands-on testing.</p>
+<h3>What’s free? How long does it take?</h3>
+<p>The Kitiki, Blender, FFmpeg, Python and recording yourself are free. Agent plans and generated voices can cost money. Check your limits before you start. Rendering a minute can take hours with a graphics chip or days on the processor alone.</p>
+<p>People and hands can still look wrong. You check the story, three stills and the rough cut. You decide when to post. Nobody can promise views.</p>
+</div>
+</div>
+</section>
+<section id="film" class="band dark">
+<div class="wrap">
+<div class="label">Inside a film by The Kitiki</div>
+<h2>How a tower crane <em>grows.</em></h2>
+<div class="steps" role="tablist" aria-label="Film stages"><button role="tab" aria-selected="true">Story</button><button role="tab">Voice</button><button role="tab">3D</button><button role="tab">Edit</button><button role="tab">Post</button></div>
+<div class="stage" id="story" role="tabpanel">
+<div><h3>Who put it up there?</h3><p>The agent writes the question a child might ask at a traffic light. A second agent checks the claims. You decide which line still sounds like you.</p><p>The draft said fifty floors. The checker found cranes climbing inside towers that tall in the city. Our shot shows a crane outside. The writer dropped the floor count.</p><a href="library.html#script">Read the script and all 25 checks ↗</a></div>
+<div class="slate"><img loading="lazy" src="./media/s01.webp" alt="Looking up the glass tower to a crane beside the open floors"><div><div class="label">Script · Line 01</div><blockquote>“Who put that crane all the way up there?”</blockquote><details><summary>See the first draft</summary><p>“Who put that crane on top of a fifty-floor building in this city?”</p></details></div></div>
+</div>
+<div class="stage" id="voice" role="tabpanel" hidden>
+<div><h3>Listen for “jack”.</h3><p>You choose a recording or a generated voice. The agent estimates where each word starts. Listen back and correct the cue if the jack moves too soon.</p><p>Tap a word to hear the line from there. Watch how the captions group words into short phrases. Times are seconds into the film.</p></div>
+<div class="audio"><audio preload="none" src="./media/jack.mp3" aria-label="Tower crane narration, line twelve"></audio>
+<div class="subtitle"><img loading="lazy" src="./media/s13.webp" alt="The jack and the red section waiting beside the crane"><span>Now the bolts</span></div><div class="transport"><button id="listen" class="play" aria-label="Play narration"><svg class="solid" viewBox="0 0 24 24"><path d="M6 3v18l14-9Z"/></svg></button><div class="wave"><img loading="lazy" src="./media/wave.svg" width="480" height="100" alt="Waveform of the spoken line"><i></i></div><output aria-live="off">45.38</output></div>
+<div class="words" role="group" aria-label="Transcript with approximate word times"><button data-second="45.45">Now<small>45.45</small></button><button data-second="45.76">the<small>45.76</small></button><button data-second="46.07">bolts<small>46.07</small></button><button data-second="46.54">come<small>46.54</small></button><button data-second="46.93">out,<small>46.93</small></button><button data-second="47.32">and<small>47.32</small></button><button data-second="47.54">the<small>47.54</small></button><button data-second="47.77">jack<small>47.77</small></button><button data-second="48.04">pushes<small>48.04</small></button><button data-second="48.43">the<small>48.43</small></button><button data-second="48.66">whole<small>48.66</small></button><button data-second="48.99">head<small>48.99</small></button><button data-second="49.27">up.<small>49.27</small></button></div></div>
+</div>
+<div class="stage" id="world" role="tabpanel" hidden>
+<div><h3>Look under the cab.</h3><p>The arm already fills the top. Where could another piece fit? The agent builds the crane in Blender, then lifts its head to open a gap. You check three stills to see if the camera makes that gap clear.</p><p>Drag across the model to see what paint, glass and morning light add.</p></div>
+<div class="compare"><img loading="lazy" src="./media/final.webp" alt="Finished yellow crane and concrete tower"><img loading="lazy" src="./media/wire.webp" alt="The matching crane as a wire mesh"><b>Wire</b><b>Final</b><i>↔</i><input type="range" min="0" max="100" value="46" aria-label="Wireframe coverage in percent"></div>
+</div>
+<div class="stage" id="edit" role="tabpanel" hidden>
+<div><h3>Does the order make sense?</h3><p>The agent cuts the rough film to the voice. A fresh viewer checks it. You can ask to see a particular second again. Here, the hook has to bring the new piece up before it’s busy balancing the head.</p><a href="library.html#tower-crane">Explore all 21 shots ↗</a></div>
+<div class="cuts"><img loading="lazy" src="./media/s10.webp" alt="The red mast section beside the crane"><div><button aria-pressed="true" data-shot="10"><small>10 / 29.75s</small>Park the red section</button><button aria-pressed="false" data-shot="12"><small>12 / 39.75s</small>Balance the head</button><button aria-pressed="false" data-shot="13"><small>13 / 45.38s</small>Lift the head</button><button aria-pressed="false" data-shot="14"><small>14 / 49.62s</small>Slide the piece in</button></div></div>
+</div>
+<div class="stage" id="post" role="tabpanel" hidden>
+<div><h3>Would you give away the ending?</h3><p>The last crane fits in the lift, in pieces. The agent drafts a caption and suggests a cover frame. You choose how much to reveal, check the words on a phone and publish it yourself.</p><p>Switch covers to see how the same story can open with a question or its answer.</p></div>
+<div class="slate cover"><img loading="lazy" src="./media/s01.webp" alt="A tower crane high above the street"><div><div class="label">Script excerpt</div><blockquote>“Who put that crane all the way up there?”</blockquote><button class="outline" id="change">Try the ending</button></div></div>
+</div>
+<div class="advance"><span>01 / 05</span><button>Next · Voice <svg><use href="#arrow"/></svg></button></div>
+</div>
+</section>
+<section class="wrap split band" id="skills"><div><div class="label">The toolkit</div><h2>Six <em>skills.</em></h2><p>A skill is a folder of instructions, examples or scripts your agent can use. Take one or run the whole set.</p></div><div><details class="skill" id="skill-thekitiki"><summary><small>01</small>thekitiki</summary><h3>Run the film</h3><p>One folder holds every step. If the script changes, old narration may no longer fit. The agent checks what still matches before it resumes. It waits for your approval on the story, the stills and the rough film.</p><code>brief.json</code><a href="library.html#thekitiki">Open thekitiki locally ↗</a></details><details class="skill" id="skill-story"><summary><small>02</small>story</summary><h3>Find the next question</h3><p>The crane needs to grow, but the cab is in the way. Start with that problem. Have a fresh listener retell the script after hearing it once, then ask a different agent for evidence behind each claim.</p><code>script.txt + facts.json</code><a href="library.html#story">Open story locally ↗</a></details><details class="skill" id="skill-voice-timing"><summary><small>03</small>voice-timing</summary><h3>Give every word a time</h3><p>Record one file per line to make retakes easy. The agent uses pauses and word lengths to estimate timing. A loud sound on “bolts” can betray even a small error, so check that cue by ear.</p><code>voice.wav + timing.json</code><a href="library.html#voice-timing">Open voice-timing locally ↗</a></details><details class="skill" id="skill-blender-world"><summary><small>04</small>blender-world</summary><h3>Build one moving world</h3><p>Ask where the jack is at any second of the film. Every shot gets the answer from the same clock. That lets you redraw a close-up without changing where the next wide shot begins.</p><code>shots.json + world.py</code><a href="library.html#blender-world">Open blender-world locally ↗</a></details><details class="skill" id="skill-film-build"><summary><small>05</small>film-build</summary><h3>Assemble a rough cut</h3><p>Render small first. The agent joins the shots, groups captions around spoken words and balances sound. If only a caption changes, it can reuse the pictures. Watch the full-size cut again for flicker.</p><code>rough.mp4 + final.mp4</code><a href="library.html#film-build">Open film-build locally ↗</a></details><details class="skill" id="skill-film-review"><summary><small>06</small>film-review</summary><h3>Prove the fix</h3><p>Give the cut to someone who never saw the plan. Record the second, the problem and what should happen instead. Compare both versions at that same second, then check the neighbouring shots.</p><code>review.json</code><a href="library.html#film-review">Open film-review locally ↗</a></details></div></section>
+<section class="series band" id="series"><div class="wrap split">
+<div><div class="label">On Instagram · Telugu</div><h2>Next in <em>the series.</em></h2><img loading="lazy" width="760" height="760" src="./media/series.webp" alt="Akhil explaining The Kitiki in his studio"></div>
+<div><ol start="2">
+<li><h3>Five agents, one video</h3>Why the writer needs a separate fact checker, and where you say “malli chey”.</li>
+<li><h3>One line on your laptop</h3>Check the computer and try a short borewell scene.</li>
+<li><h3>A story worth staying for</h3>What happens when rain gets inside a house? Turn one problem into the next, then direct the voice.</li>
+<li><h3>From story to 3D</h3>Ride along on a crane bolt, sync the motion to the words and check a repair in the rough cut.</li>
+</ol>
+<a class="cta" href="https://www.instagram.com/gurrapu.akhil/"><svg><use href="#ig"/></svg>Follow @gurrapu.akhil<svg><use href="#up"/></svg></a><p>The next steps come there.</p></div>
+</div></section>
+</main>
+<footer class="dark"><div class="wrap"><p>Archived walkthrough by The Kitiki · <a href="https://aisarva.com/thekitiki/">Original site</a> · <a href="LICENSE">Toolkit licence</a></p><div><a href="library.html">Library ↗</a><a href="https://www.instagram.com/thekitiki/">@thekitiki ↗</a><a href="./index.md">Text version</a><a href="#top">Back up ↑</a></div>
+<p>Under GPL-3.0-or-later you can use and change The Kitiki for paid work too, and if you share the kit or your changes, keep the source open under the same licence.</p></div></footer>
+</body></html>

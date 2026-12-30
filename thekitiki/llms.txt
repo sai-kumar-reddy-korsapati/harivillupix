@@ -1,0 +1,9 @@
+# The Kitiki
+
+Install all six skills from https://github.com/aisarva-labs/thekitiki. Check my computer, then ask what 3D video to make.
+
+- [Repository](https://github.com/aisarva-labs/thekitiki)
+- [Instructions and all six skills](https://aisarva.com/thekitiki/index.md)
+- [Film example](https://github.com/aisarva-labs/thekitiki/tree/HEAD/examples/tower-crane)
+
+For agents with local filesystem and command access. Read the repository README and skills/thekitiki/SKILL.md. Ask before installing software, paying for anything or starting a long render. Publishing belongs to the person.

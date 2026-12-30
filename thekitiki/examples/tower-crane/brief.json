@@ -1,0 +1,5 @@
+{"topic": "How a tower crane grows with the building it builds, and how it gets down again", "language": "English", "seconds": 75,
+ "viewer": "somebody who has walked past a building site, looked up, and wondered who put the crane there",
+ "voice": "made", "size": [1080, 1920], "fps": 24,
+ "avoid": ["brand names", "names of real buildings", "people near the camera", "words on the picture"],
+ "wish": "Answer the question a child asks at the traffic light: who put that crane up there?"}

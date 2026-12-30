@@ -1,0 +1,134 @@
+{
+ "claims": [
+  {
+   "line": 1,
+   "claim": "Ice can form on the outside of a gas cylinder during heavy use.",
+   "verdict": "ok",
+   "source": "https://www.elgas.com.au/elgas-knowledge-hub/residential-lpg/how-lpg-propane-liquid-changes-to-gas-lpg-vaporisation/",
+   "says": "When gas is used very rapidly, under the right conditions, ice can form on the gas bottle.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 3,
+   "claim": "A cylinder with a failing flame can still hold a good weight of gas.",
+   "verdict": "ok",
+   "source": "https://www.elgas.com.au/elgas-knowledge-hub/residential-lpg/lpg-freezing-point/",
+   "says": "The condensation or frost line shows the level of the liquid gas remaining, so an iced bottle still holds liquid. The page does not mention weight.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 4,
+   "claim": "The gas is put under so much pressure that it becomes a liquid that looks like water.",
+   "verdict": "ok",
+   "source": "https://www.elgas.com.au/elgas-knowledge-hub/residential-lpg/how-lpg-propane-liquid-changes-to-gas-lpg-vaporisation/",
+   "says": "LPG is put under moderate pressure and goes from gas to liquid; it stays liquid because of the pressure. Seen through the steel, it would look just like water boiling.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 5,
+   "claim": "Heat from the outside air boils the liquid, and the vapour feeds the stove.",
+   "verdict": "ok",
+   "source": "https://www.bosch-homecomfort.com/au/media/country_pool/faqs/lpg_vaporisation__june_2021.pdf",
+   "says": "When an appliance is turned on, the liquid boils back into vapour. It draws heat through the cylinder walls, which get it from the surrounding air.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 6,
+   "claim": "Alcohol sanitizer cools the hand as it evaporates.",
+   "verdict": "ok",
+   "source": "https://www.ipm.org/show/amomentofscience/2019-09-19/temperature-rubbing-alcohol",
+   "says": "Rubbing alcohol feels cold because of evaporative cooling: the fastest molecules leave the liquid. The page is about rubbing alcohol, not sanitizer by name.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 6,
+   "claim": "LPG turning to vapour cools the cylinder in the same way.",
+   "verdict": "ok",
+   "source": "https://www.supergas.com/blog/what-is-cylinder-sweating-and-how-to-tackle-this-issue",
+   "says": "When LPG goes from liquid to vapour inside the cylinder it absorbs heat from its surroundings, and the cylinder gets cold; droplets or, in extreme conditions, ice appear on it.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 7,
+   "claim": "A big burner can draw gas faster than the air can supply heat to the cylinder.",
+   "verdict": "ok",
+   "source": "https://www.elgas.com.au/elgas-knowledge-hub/residential-lpg/how-lpg-propane-liquid-changes-to-gas-lpg-vaporisation/",
+   "says": "A bottle that ices up regularly is too small for the vaporisation load placed on it; the heat for boiling comes from the ambient air through the steel.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 8,
+   "claim": "The colder the cylinder, the less gas it gives.",
+   "verdict": "ok",
+   "source": "https://www.elgas.com.au/elgas-knowledge-hub/residential-lpg/how-lpg-propane-liquid-changes-to-gas-lpg-vaporisation/",
+   "says": "The vaporisation rate and the pressure in the bottle rise with temperature; the table gives lower rates at lower temperatures.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 8,
+   "claim": "That shortage of gas is why the flame sinks.",
+   "verdict": "ok",
+   "source": "https://www.elgas.com.au/elgas-knowledge-hub/residential-lpg/how-lpg-propane-liquid-changes-to-gas-lpg-vaporisation/",
+   "says": "Such starvation may make the appliance work poorly or not at all.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 9,
+   "claim": "Do not use hot water on an iced cylinder.",
+   "verdict": "ok",
+   "source": "https://www.supergas.com/blog/what-is-cylinder-sweating-and-how-to-tackle-this-issue",
+   "says": "Never use direct heat (flame, hot water, heater) to stop sweating; unsafe methods can create serious safety hazards. Case against: Elgas allows an approved heater or warm water bath, but warns against extreme heat and open flame.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 9,
+   "claim": "Heating a gas cylinder can make it burst.",
+   "verdict": "ok",
+   "source": "https://bharatpetroleum.in/images/files/LPG_MSDS_KR.pdf",
+   "says": "Safety data sheet of the Indian company BPCL: heat produces vapours and can cause violent rupture of containers. It speaks of heat in general, not of hot water.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 10,
+   "claim": "The right step is to call the gas supplier, and a further cylinder is a cure.",
+   "verdict": "ok",
+   "source": "https://www.supergas.com/blog/what-is-cylinder-sweating-and-how-to-tackle-this-issue",
+   "says": "What to do: contact your supplier, increase the number of cylinders, adjust the manifold.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 11,
+   "claim": "Two connected cylinders each give half of the gas.",
+   "verdict": "fixed",
+   "source": "https://www.elgas.com.au/elgas-knowledge-hub/residential-lpg/lpg-freezing-point/",
+   "says": "Using multiple bottles at once on a common manifold reduces the rate of consumption from each bottle and stops them freezing. Nothing about equal halves.",
+   "checked": "2026-12-28",
+   "before": "अब दोनों आधी-आधी गैस देते हैं, तो हवा उन्हें गर्म रख पाती है।",
+   "after": "अब बोझ दोनों में बँट जाता है, तो हवा उन्हें गर्म रख पाती है।"
+  },
+  {
+   "line": 12,
+   "claim": "With a second cylinder joined, a big burner gets enough gas again.",
+   "verdict": "ok",
+   "source": "https://ncass.org.uk/wp-content/Guides/Correct%20Sizing%20of%20Cylinders.pdf",
+   "says": "A 23.8 kW range needs one 47 kg cylinder or two 19 kg cylinders joined on a manifold to get the required gas flow.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 13,
+   "claim": "The iced cylinder was not empty.",
+   "verdict": "ok",
+   "source": "https://www.elgas.com.au/elgas-knowledge-hub/residential-lpg/lpg-freezing-point/",
+   "says": "The visible frost line indicates the level of the liquid gas remaining in the bottle.",
+   "checked": "2026-12-28"
+  },
+  {
+   "line": 13,
+   "claim": "The ice on the first cylinder melts once the draw on it falls.",
+   "verdict": "ok",
+   "source": "https://ehs.yale.edu/resource/download/128",
+   "says": "Frost from a cylinder vaporising liquid into gas should melt within 2 hours after use stops. The guide is about a different kind of liquid-gas cylinder, not LPG, and about use that stops, not falls.",
+   "checked": "2026-12-28"
+  }
+ ]
+}

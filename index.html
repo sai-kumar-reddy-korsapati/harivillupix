@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HarivilluPix · Filmmaking library</title>
+<style>
+@font-face{font-family:Inter;src:url(thekitiki/media/inter.woff2);font-weight:100 900}
+@font-face{font-family:Instrument;src:url(thekitiki/media/italic.ttf);font-style:italic}
+*{box-sizing:border-box}
+body{background:#f6f3eb;color:#1f2826;font:16px/1.55 Inter,Arial,sans-serif;margin:0 auto;width:min(90%,1100px)}
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:24px 0}
+header{border-bottom:1px solid #cbcfc6}
+strong{font-size:24px;letter-spacing:-1.2px;display:flex;align-items:center;gap:10px}
+strong:before{content:"";width:31px;height:31px;background:repeating-radial-gradient(circle at bottom left,#232b28 0 4px,transparent 4px 7px);border-radius:0 100% 0 0}
+a{color:inherit;text-underline-offset:4px}
+section{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:6% 0}
+figure{margin:0;background:#93ccc5;border-radius:24px;overflow:hidden}
+img{display:block;width:100%}
+small{font:600 12px monospace;letter-spacing:1.7px}
+h1{font-size:clamp(48px,6vw,86px);line-height:1;letter-spacing:-.065em;margin:20px 0}
+em{font:italic 1.12em/1 Instrument,serif;color:#17645a;letter-spacing:-.025em}
+p{max-width:46ch;color:#485651}
+nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:30px;font-size:15px;font-weight:600}
+nav a:first-child{padding:14px 20px;background:#1f2826;color:white;border-radius:9px;text-decoration:none}
+nav a:first-child:hover{background:#17645a}
+aside{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+aside a{border:1px solid #c5ccc3;border-radius:14px;display:grid;padding:22px;text-decoration:none}
+aside a:hover{background:#e0eee6}
+b{font-size:19px;letter-spacing:-.5px}
+span,footer{font-size:14px;color:#4d5c58}
+@media(max-width:760px){section,aside{grid-template-columns:1fr;gap:24px}section{padding:36px 0}aside{gap:10px}header small{display:none}nav{gap:15px}aside a{padding:15px}header{padding:15px 0}}
+</style>
+</head>
+<body>
+<header><strong>HarivilluPix</strong><small>FILMMAKING LIBRARY</small><a href="thekitiki/library.html">Search files ↗</a></header>
+<main>
+<section>
+<div><small>01 &nbsp; / &nbsp; THE KITIKI</small>
+<h1>Make a 3D film<br><em>shot by shot.</em></h1>
+<p>How does a tower crane climb a building? Follow one vertical film from its opening question to the final cut, with six AI skills and the Blender code behind all 21 shots.</p>
+<nav><a href="thekitiki/">Open The Kitiki →</a><a href="thekitiki/#film">Explore the film</a></nav></div>
+<figure><img src="thekitiki/media/crane.webp" width="700" height="580" style="height:auto" alt="A yellow tower crane above a city under construction"></figure>
+</section>
+<aside aria-label="Resources">
+<a href="thekitiki/#skills"><b>Six agent skills ↗</b><span>Story, voice, 3D, editing and review</span></a>
+<a href="thekitiki/library.html#tower-crane"><b>Tower crane project ↗</b><span>Stills, narration, timing and code</span></a>
+<a href="thekitiki/thekitiki.zip" download><b>Offline archive ↓</b><span>Walkthrough and project files · 7.8 MB</span></a>
+</aside>
+</main>
+<footer>Featuring The Kitiki by Aisarva Labs <a href="thekitiki/LICENSE">Toolkit licence</a></footer>
+</body></html>
