@@ -1,6 +1,6 @@
 # HarivilluPix
 
-A standalone filmmaking library for GitHub Pages. Publish the root of main with no build step.
+A standalone filmmaking library for GitHub Pages. GitHub Pages serves the root of the `gh-pages` branch with no build step. After testing changes on `main`, publish with `git push origin main:gh-pages`.
 
 - [Library home](https://sai-kumar-reddy-korsapati.github.io/harivillupix/index.html)
 - [The Kitiki walkthrough](https://sai-kumar-reddy-korsapati.github.io/harivillupix/thekitiki/index.html)
