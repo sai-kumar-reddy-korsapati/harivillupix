@@ -1,0 +1,19 @@
+{
+  "name": "thekitiki",
+  "version": "0.1.0",
+  "description": "Skills that let a coding agent make upright 3D explainer films in Blender: story, fact check, voice timing, 3D world, captions, sound, and a review of the finished film.",
+  "author": {
+    "name": "The Kitiki"
+  },
+  "homepage": "https://github.com/sai-kumar-reddy-korsapati/harivillupix",
+  "repository": "https://github.com/sai-kumar-reddy-korsapati/harivillupix",
+  "license": "GPL-3.0-or-later",
+  "keywords": [
+    "video",
+    "blender",
+    "3d",
+    "explainer",
+    "animation"
+  ],
+  "displayName": "The Kitiki"
+}

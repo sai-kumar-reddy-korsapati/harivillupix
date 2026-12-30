@@ -28,7 +28,7 @@ from pathlib import Path
 
 SKILLS = Path(__file__).resolve().parents[2]        # the folder in which the skills stand side by side
 NAMES = ("thekitiki", "story", "voice-timing", "blender-world", "film-build", "film-review")
-ADD = "npx skills add aisarva-labs/thekitiki"
+ADD = "Restore the six sibling folders from the HarivilluPix ZIP, then run the check again."
 SYSCTL = "/usr/sbin/sysctl"
 MAC, WIN = sys.platform == "darwin", os.name == "nt"
 PROBE = 4                                           # samples of the test picture on the processor

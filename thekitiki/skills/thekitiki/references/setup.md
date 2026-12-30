@@ -73,9 +73,9 @@ Install all six together. Use one method per project.
 
 | Method | Steps |
 |---|---|
-| Skills CLI | Install Node.js with npm and Git. Run `npx skills add aisarva-labs/thekitiki` and select all six skills. For a local copy use `npx skills add ./thekitiki` from its parent folder. |
-| [Claude Code](https://code.claude.com/docs/en/plugins/install) 2.1.275 or later | In a session, run `/plugin install thekitiki --marketplace aisarva-labs/thekitiki`. |
-| [Codex](https://developers.openai.com/plugins/build/plugins) | Run `codex plugin marketplace add aisarva-labs/thekitiki`, then `codex plugin add thekitiki@thekitiki` if your CLI supports it. Otherwise select The Kitiki in the desktop Plugins Directory. |
+| Skills CLI | Install Node.js with npm and Git. From the extracted folder, run `npx skills add ./skills` and select all six skills. |
+| [Claude Code](https://code.claude.com/docs/en/plugins/install) 2.1.275 or later | From the extracted folder run `/plugin marketplace add .` and then `/plugin install thekitiki@thekitiki`. |
+| [Codex](https://developers.openai.com/plugins/build/plugins) | Run `codex plugin marketplace add .`, then `codex plugin add thekitiki@thekitiki` if your CLI supports it. Otherwise follow the manual method below. |
 | [Gemini CLI](https://geminicli.com/docs/cli/skills/) | From the repository root, run `gemini skills link ./skills --scope workspace`. Keep the folder in place. |
 | Manual | Open the downloaded repository and ask the agent to follow `skills/thekitiki/SKILL.md`. |
 

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "thekitiki",
+  "version": "0.1.0",
+  "description": "Skills that let a coding agent make upright 3D explainer films in Blender: story, fact check, voice timing, 3D world, captions, sound, and a review of the finished film.",
+  "author": {
+    "name": "The Kitiki"
+  },
+  "homepage": "https://github.com/sai-kumar-reddy-korsapati/harivillupix",
+  "repository": "https://github.com/sai-kumar-reddy-korsapati/harivillupix",
+  "license": "GPL-3.0-or-later",
+  "keywords": [
+    "video",
+    "blender",
+    "3d",
+    "explainer",
+    "animation"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/thekitiki/SKILL.md",
+      "interface": {
+        "displayName": "The Kitiki",
+        "shortDescription": "Makes 3D explainer films in Blender",
+        "longDescription": "Skills that let a coding agent make upright 3D explainer films in Blender: story, fact check, voice timing, 3D world, captions, sound, and a review of the finished film.",
+        "developerName": "The Kitiki",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://github.com/sai-kumar-reddy-korsapati/harivillupix",
+        "defaultPrompt": [
+          "Use thekitiki to check whether my computer is ready to make a film.",
+          "Use thekitiki to make a 60-second film about how a tower crane grows with its building."
+        ]
+      }
+    }
+  }
+}

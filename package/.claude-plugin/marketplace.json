@@ -1,0 +1,14 @@
+{
+  "name": "thekitiki",
+  "description": "3D explainer films made by a coding agent",
+  "owner": {
+    "name": "The Kitiki"
+  },
+  "plugins": [
+    {
+      "name": "thekitiki",
+      "source": "./",
+      "description": "Skills that let a coding agent make upright 3D explainer films in Blender: story, fact check, voice timing, 3D world, captions, sound, and a review of the finished film."
+    }
+  ]
+}

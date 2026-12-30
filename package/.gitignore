@@ -1,0 +1,19 @@
+# Local instructions and secrets
+/CLAUDE.local.md
+.env
+
+# Films stay on your computer
+films/
+
+# Blender backup files
+*.blend[0-9]*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -24,7 +24,7 @@ Everything rests on one decision: **the world is a function of film seconds.** O
 | `references/shot-plan.md` | you write or receive a shot list |
 | `references/pitfalls.md` | before the first render, and when a picture is wrong |
 | `scripts/launch.py` | never needs reading; it finds Blender and runs the other scripts |
-| `examples/tower-crane/` in [The Kitiki repository](https://github.com/aisarva-labs/thekitiki) | the subject is a machine, a building or a city: a whole film in 21 shots. Not on this disk? Fetch it |
+| `examples/tower-crane/` in [the local project](../../examples/tower-crane/README.md) | the subject is a machine, a building or a city: a whole film in 21 shots. Not on this disk? Fetch it |
 
 ## The look
 

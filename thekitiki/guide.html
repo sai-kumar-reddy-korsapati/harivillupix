@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Kitiki · Reading guide</title>
+<style>body{max-width:44rem;margin:auto;padding:4vw 6vw;background:#f6f3eb;color:#1f2826;font:18px/1.65 system-ui}h1,h2,h3{line-height:1.18;margin-top:1.5em}a{color:#125e56;text-underline-offset:3px}code{overflow-wrap:anywhere}</style>
+<a href="index.html">← The Kitiki</a> · <a href="index.md">Markdown</a>
+<h1>The Kitiki — make 3D explainer films with AI agents</h1>
+<p>Use all six skills from the extracted skills/ folder. Check my computer, then ask what 3D video to make.</p>
+<p><a href="thekitiki.zip">Download the offline ZIP</a> · <a href="library.html">Library</a> · <a href="index.html">Interactive walkthrough</a></p>
+<h2>First run</h2>
+<p>On a computer, extract the offline ZIP and open the folder containing skills/ in a coding agent that can read files and run commands. Paste the instruction above. For a developer with Node.js, the alternative installation command is <code>npx skills add ./skills</code>. Choose one method.</p>
+<p>Install the six sibling folders from skills/ in the project&#x27;s skills directory. Read skills/thekitiki/SKILL.md. From the thekitiki skill run <code>python scripts/doctor.py --no-draw</code> (python3 on macOS or Linux). Explain missing tools and ask before installing them. Offer a test picture to estimate render time. Ask for topic, language and voice. Try “Show me how a borewell is drilled in six seconds.”</p>
+<p>The Kitiki, Blender 5, FFmpeg, Python 3.9+ and your own phone recording are free. Agent and speech plans can cost money. A minute may take hours to render with a graphics chip or days on the processor. Mac requires Apple silicon (M1 or newer). Windows and Linux still need hands-on validation. Check people and hands carefully. Views are unpredictable.</p>
+<h2><a href="library.html#tower-crane">Tower crane</a></h2>
+<p>1. Story. “Who put that crane all the way up there?” Check facts.json for why the writer dropped the floor count.</p>
+<p>2. Voice. Line 12 puts “jack” at about 47.77 seconds. Check the estimate against voice.wav.</p>
+<p>3. 3D. The head rises to clear a space under the cab. Compare the wire model with the finished picture.</p>
+<p>4. Edit. Shots 10, 12, 13 and 14 show the new piece waiting, the head balanced, the lift and the insertion. Review the order with a fresh viewer.</p>
+<p>5. Post. Choose a cover and caption. Only the person decides when to publish.</p>
+<h2>Skills</h2>
+<h3><a href="library.html#thekitiki">thekitiki</a> — Run the film</h3>
+<p>One folder holds every step. If the script changes, old narration may no longer fit. The agent checks what still matches before it resumes. It waits for your approval on the story, the stills and the rough film. Files: brief.json.</p>
+<h3><a href="library.html#story">story</a> — Find the next question</h3>
+<p>The crane needs to grow, but the cab is in the way. Start with that problem. Have a fresh listener retell the script after hearing it once, then ask a different agent for evidence behind each claim. Files: script.txt + facts.json.</p>
+<h3><a href="library.html#voice-timing">voice-timing</a> — Give every word a time</h3>
+<p>Record one file per line to make retakes easy. The agent uses pauses and word lengths to estimate timing. A loud sound on “bolts” can betray even a small error, so check that cue by ear. Files: voice.wav + timing.json.</p>
+<h3><a href="library.html#blender-world">blender-world</a> — Build one moving world</h3>
+<p>Ask where the jack is at any second of the film. Every shot gets the answer from the same clock. That lets you redraw a close-up without changing where the next wide shot begins. Files: shots.json + world.py.</p>
+<h3><a href="library.html#film-build">film-build</a> — Assemble a rough cut</h3>
+<p>Render small first. The agent joins the shots, groups captions around spoken words and balances sound. If only a caption changes, it can reuse the pictures. Watch the full-size cut again for flicker. Files: rough.mp4 + final.mp4.</p>
+<h3><a href="library.html#film-review">film-review</a> — Prove the fix</h3>
+<p>Give the cut to someone who never saw the plan. Record the second, the problem and what should happen instead. Compare both versions at that same second, then check the neighbouring shots. Files: review.json.</p>
+<h2>Series</h2>
+<p><a href="index.html#series">Series outline</a> · <a href="library.html#skills/thekitiki/references/setup.md">Setup</a> · <a href="library.html#story">Story</a> · <a href="library.html#voice-timing">Voice</a> · <a href="library.html#blender-world">3D</a> · <a href="library.html#film-review">Review</a></p>
+<p>GPL-3.0-or-later. Use and change the kit for paid work too, and share its source under the same licence when passing it on.</p></html>

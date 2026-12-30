@@ -1,0 +1,78 @@
+# Installs what references/setup.md says, by the commands written there, on three systems; then runs the doctor and makes its small film.
+name: check
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  small-film:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    env:
+      PYTHONUTF8: "1"
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Windows, winget
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          if (-not (Get-Command winget -ErrorAction SilentlyContinue)) {
+            Install-Module -Name Microsoft.WinGet.Client -Force -Scope CurrentUser
+            Repair-WinGetPackageManager -AllUsers
+          }
+          winget --version
+
+      # the only addition to the commands of setup.md: nobody is here to answer winget's questions
+      - name: Windows, Blender and ffmpeg
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $quiet = "--accept-source-agreements", "--accept-package-agreements", "--disable-interactivity"
+          winget install --id BlenderFoundation.Blender --exact --version 5.2.3 $quiet
+          winget install --id Gyan.FFmpeg --exact $quiet
+          "$env:LOCALAPPDATA\Microsoft\WinGet\Links" >> $env:GITHUB_PATH
+          "$env:ProgramFiles\WinGet\Links" >> $env:GITHUB_PATH
+
+      - name: Mac, Blender and ffmpeg
+        if: runner.os == 'macOS'
+        run: |
+          brew install --cask blender@lts
+          brew install ffmpeg
+
+      - name: Linux, Blender and ffmpeg
+        if: runner.os == 'Linux'
+        run: |
+          sudo snap install blender --channel=5.2lts/stable --classic
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg python3
+
+      - name: Doctor, with a small film on the processor
+        shell: bash
+        run: |
+          python3 --version || python --version
+          PY=$(command -v python3 || command -v python)
+          "$PY" skills/thekitiki/scripts/doctor.py --engine cycles --anyway --film
+
+      - name: Status of that film
+        shell: bash
+        run: |
+          PY=$(command -v python3 || command -v python)
+          "$PY" skills/thekitiki/scripts/status.py films/first-film || test $? -eq 1
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: first-film-${{ matrix.os }}
+          path: films/first-film/rough.mp4
+          if-no-files-found: warn

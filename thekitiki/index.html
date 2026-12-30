@@ -80,20 +80,20 @@
 </div>
 </div>
 </div>
-<aside class="person"><div class="wrap"><img width="50" height="50" src="./media/portrait.webp" alt="Akhil in front of his teal wall"><div><strong>Follow <a href="https://www.instagram.com/gurrapu.akhil/">@gurrapu.akhil</a></strong><span> The next steps come there, in Telugu.</span></div><a href="https://www.instagram.com/gurrapu.akhil/" aria-label="Follow Akhil on Instagram"><svg><use href="#ig"/></svg><span>Instagram</span><svg><use href="#up"/></svg></a></div></aside>
+<aside class="person"><div class="wrap"><img width="50" height="50" src="./media/portrait.webp" alt="Akhil in front of his teal wall"><div><strong>The Kitiki by @gurrapu.akhil</strong><span> Explore the lessons here on HarivilluPix.</span></div><a href="#series">Lessons ↓</a></div></aside>
 <section id="start" class="wrap band split">
 <div><div class="label">Getting set up</div><h2>Start <em>here.</em></h2><p lang="te-Latn">Coding raakapoyina parledu.</p><div class="strip" aria-hidden="true"><img loading="lazy" src="./media/s02.webp" alt=""><img loading="lazy" src="./media/s13.webp" alt=""><img loading="lazy" src="./media/s20.webp" alt=""></div></div>
 <div>
 <div class="switch" role="tablist" aria-label="Choose your experience"><button role="tab" aria-selected="true">My first agent</button><button role="tab">Developer</button></div>
 <div role="tabpanel" id="first">
 <h3><a href="thekitiki.zip" download>Download the ZIP</a> and open the extracted folder.</h3>
-<p>An agent can write files and run programs there with your permission. Install <a href="https://claude.com/download">Claude Desktop</a> and choose Code, or open <a href="https://developers.openai.com/codex/app/">Codex</a>. Sign in and choose that folder.</p>
+<p>An agent can write files and run programs there with your permission. Install Claude Desktop and choose Code, or open Codex. Sign in and choose that folder. <a href="library.html#skills/thekitiki/references/setup.md">Read the setup guide</a>.</p>
 <h3>Paste the <a href="#install">prompt above</a> into the agent.</h3>
 <p>It checks what’s missing. Review each install before you agree. When it asks for a topic, try “Show me how a borewell is drilled in six seconds.” Pick a language and record your voice on your phone.</p>
 </div>
 <div role="tabpanel" id="dev" hidden>
 <h3>Install from your project root.</h3>
-<p>With Node.js installed, run the repo’s command in your terminal. Choose your agent and all six skills. You can set <code>DISABLE_TELEMETRY=1</code> in your environment first to disable the installer’s usage reports.</p>
+<p>Extract the ZIP first. With Node.js installed, run this command from the folder containing skills/ in your terminal. Choose your agent and all six skills. You can set <code>DISABLE_TELEMETRY=1</code> in your environment first to disable the installer’s usage reports.</p>
 <div class="snippet"><code id="shell">npx skills add ./skills</code><button data-copy="shell" aria-label="Copy terminal command"><svg><use href="#copy"/></svg><span></span></button></div>
 <p>Or paste this README instruction into the agent.</p>
 <div class="snippet"><code id="readme">Install The Kitiki skills from the local skills/ folder. Then check whether my computer is ready.</code><button data-copy="readme" aria-label="Copy README prompt"><svg><use href="#copy"/></svg><span></span></button></div>
@@ -140,16 +140,16 @@
 </section>
 <section class="wrap split band" id="skills"><div><div class="label">The toolkit</div><h2>Six <em>skills.</em></h2><p>A skill is a folder of instructions, examples or scripts your agent can use. Take one or run the whole set.</p></div><div><details class="skill" id="skill-thekitiki"><summary><small>01</small>thekitiki</summary><h3>Run the film</h3><p>One folder holds every step. If the script changes, old narration may no longer fit. The agent checks what still matches before it resumes. It waits for your approval on the story, the stills and the rough film.</p><code>brief.json</code><a href="library.html#thekitiki">Open thekitiki locally ↗</a></details><details class="skill" id="skill-story"><summary><small>02</small>story</summary><h3>Find the next question</h3><p>The crane needs to grow, but the cab is in the way. Start with that problem. Have a fresh listener retell the script after hearing it once, then ask a different agent for evidence behind each claim.</p><code>script.txt + facts.json</code><a href="library.html#story">Open story locally ↗</a></details><details class="skill" id="skill-voice-timing"><summary><small>03</small>voice-timing</summary><h3>Give every word a time</h3><p>Record one file per line to make retakes easy. The agent uses pauses and word lengths to estimate timing. A loud sound on “bolts” can betray even a small error, so check that cue by ear.</p><code>voice.wav + timing.json</code><a href="library.html#voice-timing">Open voice-timing locally ↗</a></details><details class="skill" id="skill-blender-world"><summary><small>04</small>blender-world</summary><h3>Build one moving world</h3><p>Ask where the jack is at any second of the film. Every shot gets the answer from the same clock. That lets you redraw a close-up without changing where the next wide shot begins.</p><code>shots.json + world.py</code><a href="library.html#blender-world">Open blender-world locally ↗</a></details><details class="skill" id="skill-film-build"><summary><small>05</small>film-build</summary><h3>Assemble a rough cut</h3><p>Render small first. The agent joins the shots, groups captions around spoken words and balances sound. If only a caption changes, it can reuse the pictures. Watch the full-size cut again for flicker.</p><code>rough.mp4 + final.mp4</code><a href="library.html#film-build">Open film-build locally ↗</a></details><details class="skill" id="skill-film-review"><summary><small>06</small>film-review</summary><h3>Prove the fix</h3><p>Give the cut to someone who never saw the plan. Record the second, the problem and what should happen instead. Compare both versions at that same second, then check the neighbouring shots.</p><code>review.json</code><a href="library.html#film-review">Open film-review locally ↗</a></details></div></section>
 <section class="series band" id="series"><div class="wrap split">
-<div><div class="label">On Instagram · Telugu</div><h2>Next in <em>the series.</em></h2><img loading="lazy" width="760" height="760" src="./media/series.webp" alt="Akhil explaining The Kitiki in his studio"></div>
+<div><div class="label">Telugu series · Study guide</div><h2>Explore <em>the lessons.</em></h2><img loading="lazy" width="760" height="760" src="./media/series.webp" alt="Akhil explaining The Kitiki in his studio"></div>
 <div><ol start="2">
-<li><h3>Five agents, one video</h3>Why the writer needs a separate fact checker, and where you say “malli chey”.</li>
-<li><h3>One line on your laptop</h3>Check the computer and try a short borewell scene.</li>
-<li><h3>A story worth staying for</h3>What happens when rain gets inside a house? Turn one problem into the next, then direct the voice.</li>
-<li><h3>From story to 3D</h3>Ride along on a crane bolt, sync the motion to the words and check a repair in the rough cut.</li>
+<li><h3><a href="library.html#thekitiki">Five agents, one video ↗</a></h3>Why the writer needs a separate fact checker, and where you say “malli chey”.</li>
+<li><h3><a href="library.html#skills/thekitiki/references/setup.md">One line on your laptop ↗</a></h3>Check the computer and try a short borewell scene.</li>
+<li><h3><a href="library.html#story">A story worth staying for ↗</a></h3>What happens when rain gets inside a house? Turn one problem into the next, then direct the voice.</li>
+<li><h3><a href="library.html#blender-world">From story to 3D ↗</a></h3>Ride along on a crane bolt, sync the motion to the words and check a repair in the rough cut.</li>
 </ol>
-<a class="cta" href="https://www.instagram.com/gurrapu.akhil/"><svg><use href="#ig"/></svg>Follow @gurrapu.akhil<svg><use href="#up"/></svg></a><p>The next steps come there.</p></div>
+<a class="cta" href="library.html">Browse all lessons →</a><p>These links open the written guides. The original Instagram episodes are separate.</p></div>
 </div></section>
 </main>
-<footer class="dark"><div class="wrap"><p>Archived walkthrough by The Kitiki · <a href="https://aisarva.com/thekitiki/">Original site</a> · <a href="LICENSE">Toolkit licence</a></p><div><a href="library.html">Library ↗</a><a href="https://www.instagram.com/thekitiki/">@thekitiki ↗</a><a href="./index.md">Text version</a><a href="#top">Back up ↑</a></div>
+<footer class="dark"><div class="wrap"><p>Archived walkthrough by The Kitiki · <a href="library.html#tower-crane">Project files</a> · <a href="LICENSE">Toolkit licence</a></p><div><a href="library.html">Library ↗</a><a href="library.html#skills/thekitiki/references/setup.md">Setup ↗</a><a href="guide.html">Text version</a><a href="#top">Back up ↑</a></div>
 <p>Under GPL-3.0-or-later you can use and change The Kitiki for paid work too, and if you share the kit or your changes, keep the source open under the same licence.</p></div></footer>
 </body></html>

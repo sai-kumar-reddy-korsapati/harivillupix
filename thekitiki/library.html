@@ -9,9 +9,9 @@ A 74.75-second explainer in 21 shots. Blender builds the crane, the tower and th
 Run these from this folder with trusted scene code only. On Windows use `py` for `python3`.
 
 ```sh
-python3 ../skills/blender-world/scripts/plan.py shots.json
-python3 ../skills/blender-world/scripts/launch.py run_scene shots.json --shot s13 --frames 1,98
-python3 ../skills/blender-world/scripts/launch.py run_scene shots.json --shot s13 --strip 45.4 49.6
+python3 ../../skills/blender-world/scripts/plan.py shots.json
+python3 ../../skills/blender-world/scripts/launch.py run_scene shots.json --shot s13 --frames 1,98
+python3 ../../skills/blender-world/scripts/launch.py run_scene shots.json --shot s13 --strip 45.4 49.6
 ```
 
 ## Which file answers what
@@ -2751,9 +2751,9 @@ Install all six together. Use one method per project.
 
 | Method | Steps |
 |---|---|
-| Skills CLI | Install Node.js with npm and Git. Run `npx skills add aisarva-labs/thekitiki` and select all six skills. For a local copy use `npx skills add ./thekitiki` from its parent folder. |
-| [Claude Code](https://code.claude.com/docs/en/plugins/install) 2.1.275 or later | In a session, run `/plugin install thekitiki --marketplace aisarva-labs/thekitiki`. |
-| [Codex](https://developers.openai.com/plugins/build/plugins) | Run `codex plugin marketplace add aisarva-labs/thekitiki`, then `codex plugin add thekitiki@thekitiki` if your CLI supports it. Otherwise select The Kitiki in the desktop Plugins Directory. |
+| Skills CLI | Install Node.js with npm and Git. From the extracted folder, run `npx skills add ./skills` and select all six skills. |
+| [Claude Code](https://code.claude.com/docs/en/plugins/install) 2.1.275 or later | From the extracted folder run `/plugin marketplace add .` and then `/plugin install thekitiki@thekitiki`. |
+| [Codex](https://developers.openai.com/plugins/build/plugins) | Run `codex plugin marketplace add .`, then `codex plugin add thekitiki@thekitiki` if your CLI supports it. Otherwise follow the manual method below. |
 | [Gemini CLI](https://geminicli.com/docs/cli/skills/) | From the repository root, run `gemini skills link ./skills --scope workspace`. Keep the folder in place. |
 | Manual | Open the downloaded repository and ask the agent to follow `skills/thekitiki/SKILL.md`. |
 
@@ -2797,7 +2797,7 @@ from pathlib import Path
 
 SKILLS = Path(__file__).resolve().parents[2]        # the folder in which the skills stand side by side
 NAMES = (&quot;thekitiki&quot;, &quot;story&quot;, &quot;voice-timing&quot;, &quot;blender-world&quot;, &quot;film-build&quot;, &quot;film-review&quot;)
-ADD = &quot;npx skills add aisarva-labs/thekitiki&quot;
+ADD = &quot;Restore the six sibling folders from the HarivilluPix ZIP, then run the check again.&quot;
 SYSCTL = &quot;/usr/sbin/sysctl&quot;
 MAC, WIN = sys.platform == &quot;darwin&quot;, os.name == &quot;nt&quot;
 PROBE = 4                                           # samples of the test picture on the processor
@@ -6550,7 +6550,7 @@ Everything rests on one decision: **the world is a function of film seconds.** O
 | `references/shot-plan.md` | you write or receive a shot list |
 | `references/pitfalls.md` | before the first render, and when a picture is wrong |
 | `scripts/launch.py` | never needs reading; it finds Blender and runs the other scripts |
-| `examples/tower-crane/` in [The Kitiki repository](https://github.com/aisarva-labs/thekitiki) | the subject is a machine, a building or a city: a whole film in 21 shots. Not on this disk? Fetch it |
+| `examples/tower-crane/` in [the local project](../../examples/tower-crane/README.md) | the subject is a machine, a building or a city: a whole film in 21 shots. Not on this disk? Fetch it |
 
 ## The look
 
