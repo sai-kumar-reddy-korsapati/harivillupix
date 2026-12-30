@@ -2,10 +2,10 @@
 
 A standalone filmmaking library for GitHub Pages. Publish the root of main with no build step.
 
-- [Library home](./index.html)
-- [The Kitiki walkthrough](./thekitiki/index.html)
-- [Search the files](./thekitiki/library.html)
-- [Offline ZIP](./thekitiki/thekitiki.zip)
+- [Library home](https://sai-kumar-reddy-korsapati.github.io/harivillupix/index.html)
+- [The Kitiki walkthrough](https://sai-kumar-reddy-korsapati.github.io/harivillupix/thekitiki/index.html)
+- [Search the files](https://sai-kumar-reddy-korsapati.github.io/harivillupix/thekitiki/library.html)
+- [Offline ZIP](https://sai-kumar-reddy-korsapati.github.io/harivillupix/thekitiki/thekitiki.zip)
 
 For local testing run `python3 -m http.server 8000 --bind 127.0.0.1` and visit http://127.0.0.1:8000/.
 
